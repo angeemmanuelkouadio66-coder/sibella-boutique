@@ -7,9 +7,9 @@
   const box=document.createElement("section");
   box.className="reas";
   box.setAttribute("aria-label","Nos engagements");
-  box.innerHTML='<div><b>🚚</b>Livraison à Abidjan, par commune</div>'
+  box.innerHTML='<div><b>🚗</b>Livraison à Abidjan, par commune</div>'
    +'<div><b>💬</b>Commande simple sur WhatsApp</div>'
-   +'<div><b>👟</b>Pointures et couleurs indiquées</div>'
+   +'<div><b>👠</b>Pointures et couleurs indiquées</div>'
    +'<div><b>📍</b>Cocody Angré 22e</div>';
   const loc=document.querySelector(".loc");
   if(loc)loc.insertAdjacentElement("afterend",box);
